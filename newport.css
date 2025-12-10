@@ -1,0 +1,65 @@
+/* Basic page styling */
+body{
+    font-family: Arial;
+    background: #462767;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header bar */
+header{
+    background: #333;
+     background-image: url("port.jpg");
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a{
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover{
+    text-decoration: underline;
+}
+
+.container{
+    width: 80%;
+    margin: auto;
+    margin-top: 20px;
+}
+
+.box{
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+}
+
+.box h2{
+    margin-top: 0;
+}
+
+.resume-btn{
+    background: #333;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.resume-btn:hover{
+    background: #555;
+}
+
+/* Footer */
+footer{
+    text-align: center;
+    background: #333;
+    color: white;
+    padding: 10px;
+    margin-top: 20px;
+}
